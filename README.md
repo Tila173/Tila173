@@ -1,52 +1,46 @@
-# 💫 About Me:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Tila Muhammad. NLP and machine learning, with a focus on Urdu. An animated attention map links “Teaching machines to read Urdu” to its Urdu translation."></picture>
 
-**👨‍💻 I'm currently working on:**
-- **Driver Drowsiness Detection** using Deep Learning.
-- **Text Summarization with Transformer** 
-- **Multimodal Emotion Recognition and Sentiment Analysis in Multi-Party Conversation Contexts**
+I work on natural language processing and machine learning for text. I'm especially interested in languages that AI underserves, and I'm currently working on improving machine understanding of Urdu.
 
-**🤝 I'm looking to collaborate on:**
-- Projects related to **Natural Language Processing (NLP)**: 
-  - Text summarization
-  - Fake news & hate speech detection
-  - Sentiment analysis
-- Machine learning applications focused on text data.
+[![Portfolio](https://img.shields.io/badge/Portfolio-1B3FA0?style=for-the-badge)](https://tila173.github.io/tila-portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1B3FA0?style=for-the-badge)](https://www.linkedin.com/in/tila-muhammad-b77498240) [![Medium](https://img.shields.io/badge/Medium-1B3FA0?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@tm.913.se.icup) [![Instagram](https://img.shields.io/badge/Instagram-1B3FA0?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/wings4scholars) [![Facebook](https://img.shields.io/badge/Facebook-1B3FA0?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/wings4scholars)
 
-**📚 I'm currently learning:**
-- **Machine Learning**, **Deep Learning**, **NLP**, and **Large Language Models (LLMs)**.
-- Exploring both **extractive** and **abstractive** text summarization techniques.
+## Working on now
 
-**🧠 Ask me about:**
-- **Text-based research**, including:
-  - NLP techniques
-  - Clustering
-  - Summarization
-- **International scholarships** (CSC, K-GKS, GKS, MEXT, MTCP, MIS).
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/drowsiness-dark.svg"><img src="assets/drowsiness-light.svg" width="270" alt="Driver drowsiness detection with deep learning"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/summarization-dark.svg"><img src="assets/summarization-light.svg" width="270" alt="Transformer text summarization, extractive and abstractive"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/emotion-dark.svg"><img src="assets/emotion-light.svg" width="270" alt="Multimodal emotion recognition and sentiment analysis in multi-party conversations"></picture>
+</p>
 
-**🎉 Fun fact:**
-- I’m passionate about exploring **underrepresented languages** in AI.
-- Currently working on improving **machine understanding of Urdu**.
+## Selected projects
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/wings4scholars?mibextid=ZbWKwL) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/wings4scholars?igsh=ODFsZWN3ZHFidGly) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tila-muhammad-b77498240?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@medium.com/@tm.913.se.icup) 
+| Project | What's inside |
+| :-- | :-- |
+| **[Fake News Detection](https://github.com/Tila173/Fake-News-Detection)** | Seven classifiers trained on one labelled dataset: SVM, Naive Bayes, KNN, gradient boosting, logistic regression, random forest and decision tree |
+| **[PAISOL internship](https://github.com/Tila173/PAISOL)** | Five machine learning notebooks, including sentiment analysis on Yelp reviews, time series forecasting and an MNIST image classifier |
+| **[Clinical Trials Analysis](https://github.com/Tila173/Clinical-Trials-Analysis)** | Exploratory analysis of COVID clinical trials: enrollment, status and trends after 2020 |
+| **[CodeX Market Entry](https://github.com/Tila173/Atomcamp-Excel-Tasks)** | Excel and Power BI analysis of a 10,000-person survey for an energy drink launch in India |
+| **[SQL Exercises](https://github.com/Tila173/Atomcamp_SQL_Exercises)** | Table design, queries and analysis from Atomcamp's Data Science and AI training |
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Tila173&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Tila173&theme=default_repocard&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Tila173&theme=default_repocard&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+## Tools
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Tila173&theme=default_repocard&no-frame=false&no-bg=true&margin-w=4)
+| | |
+| :-- | :-- |
+| **Deep learning** | ![PyTorch](https://img.shields.io/badge/PyTorch-1B3FA0?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1B3FA0?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-1B3FA0?style=flat-square&logo=keras&logoColor=white) |
+| **Machine learning** | ![Python](https://img.shields.io/badge/Python-1B3FA0?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1B3FA0?style=flat-square&logo=scikitlearn&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-1B3FA0?style=flat-square&logo=mlflow&logoColor=white) |
+| **Data** | ![Pandas](https://img.shields.io/badge/Pandas-1B3FA0?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-1B3FA0?style=flat-square&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-1B3FA0?style=flat-square&logo=scipy&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B3FA0?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1B3FA0?style=flat-square&logo=mysql&logoColor=white) |
+| **Visualization** | ![Matplotlib](https://img.shields.io/badge/Matplotlib-1B3FA0?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-1B3FA0?style=flat-square&logo=plotly&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-1B3FA0?style=flat-square) |
+| **Cloud and web** | ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-1B3FA0?style=flat-square&logo=googlecloud&logoColor=white) ![Heroku](https://img.shields.io/badge/Heroku-1B3FA0?style=flat-square) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-1B3FA0?style=flat-square&logo=githubpages&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-1B3FA0?style=flat-square&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1B3FA0?style=flat-square&logo=bootstrap&logoColor=white) ![Git](https://img.shields.io/badge/Git-1B3FA0?style=flat-square&logo=git&logoColor=white) |
+| **Writing and design** | ![LaTeX](https://img.shields.io/badge/LaTeX-1B3FA0?style=flat-square&logo=latex&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-1B3FA0?style=flat-square) ![Prezi](https://img.shields.io/badge/Prezi-1B3FA0?style=flat-square&logo=prezi&logoColor=white) |
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## Let's talk
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Tila173&limit=5&theme=default_repocard&combine_all_yearly_contributions=true)
+- **Collaborate with me on** text summarization, fake news and hate speech detection, sentiment analysis, or any machine learning project built on text.
+- **Ask me about** NLP techniques, clustering, summarization, and international scholarships (CSC, K-GKS, GKS, MEXT, MTCP, MIS).
+- **I'm learning** more about deep learning and large language models.
 
----
-[![](https://visitcount.itsvg.in/api?id=Tila173&icon=0&color=3)](https://visitcount.itsvg.in)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Tila173&border_radius=12&background=0C1A44&border=34508F&stroke=34508F&ring=4FD0CB&fire=F0AE4E&currStreakNum=F1F6F8&sideNums=F1F6F8&currStreakLabel=4FD0CB&sideLabels=B4C5EA&dates=B4C5EA"><img src="https://streak-stats.demolab.com/?user=Tila173&border_radius=12&background=F3F7F9&border=A9BCDB&stroke=A9BCDB&ring=0E8E93&fire=C4761A&currStreakNum=14286B&sideNums=14286B&currStreakLabel=0E8E93&sideLabels=3C4F85&dates=3C4F85" alt="GitHub contribution streak for Tila173"></picture>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/band-dark.svg"><img src="assets/band-light.svg" width="100%" alt=""></picture>
